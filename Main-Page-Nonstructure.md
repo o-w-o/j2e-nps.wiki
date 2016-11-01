@@ -1,0 +1,11 @@
+- HEADER
+  - BRAND "NPS 系统"
+  - USER AVATAR
+    - FUNCTION... 
+- CONTENT
+  - NAV BAR ["热点"|"收藏"|"标签列表"|"搜索"]
+  - DISPLAY AREA
+    - BREADCRUMBS{"首页"/["热点"|"收藏"|"标签"/"某一标签"|"搜索结果"]}
+    - NEWS LIST / NEWS DETIAL
+- FOOTER
+- SMART BTN
