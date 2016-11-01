@@ -3,6 +3,7 @@
 data:[
     {
         nid:number,
+        headlines: false,
         title:"标题",
         postime:"发表时间",
         origin:"来源",
